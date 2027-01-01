@@ -1,0 +1,19 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:spawn_rules": {
+    "description": { "identifier": "vampirerealm:blood_bat", "population_control": "ambient" },
+    "conditions": [
+      {
+        "condition": "minecraft:spawns_on_surface",
+        "minecraft:difficulty_filter": { "min": "easy", "max": "hard" },
+        "minecraft:weight": { "default": 30 },
+        "minecraft:herd": { "min_size": 1, "max_size": 4 },
+        "minecraft:biome_filter": {
+          "test": "has_biome_tag",
+          "operator": "==",
+          "value": "blood_moon"
+        }
+      }
+    ]
+  }
+}

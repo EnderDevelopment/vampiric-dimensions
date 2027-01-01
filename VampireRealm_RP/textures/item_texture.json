@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "resources": {
+    "item_texture": {
+      "description": { "identifier": "item_texture", "texture_name": "atlas.items" },
+      "texture_data": {
+        "blood_diamond": { "textures": "textures/items/blood_diamond" },
+        "vampire_fang": { "textures": "textures/items/vampire_fang" },
+        "blood_blade": { "textures": "textures/items/blood_blade" },
+        "blood_vial": { "textures": "textures/items/blood_vial" }
+      }
+    }
+  }
+}

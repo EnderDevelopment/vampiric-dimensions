@@ -1,0 +1,13 @@
+{
+  "format_version": 2,
+  "minecraft:dimension": {
+    "components": {
+      "minecraft:ambient_light": 0.05,
+      "minecraft:fog_identifier": "minecraft:fog_crimson_forest",
+      "minecraft:sky_color": "#1A000D",
+      "minecraft:generation": {
+        "generator_type": "overworld"
+      }
+    }
+  }
+}

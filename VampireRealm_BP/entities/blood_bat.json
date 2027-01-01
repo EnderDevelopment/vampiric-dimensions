@@ -1,0 +1,37 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "vampirerealm:blood_bat",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["vampire", "monster", "mob", "bat"] },
+      "minecraft:health": { "value": 10, "max": 10 },
+      "minecraft:movement": { "value": 0.2 },
+      "minecraft:attack": { "damage": 3 },
+      "minecraft:physics": {},
+      "minecraft:collision_box": { "width": 0.5, "height": 0.9 },
+      "minecraft:navigation.fly": {
+        "can_path_over_water": true,
+        "can_path_from_air": true,
+        "avoid_water": false
+      },
+      "minecraft:movement.fly": {},
+      "minecraft:behavior.melee_box_attack": { "priority": 2 },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 1,
+        "must_see": true,
+        "entity_types": [
+          { "filters": { "test": "is_family", "subject": "other", "value": "player" }, "max_dist": 16 }
+        ]
+      },
+      "minecraft:behavior.random_fly": { "priority": 4, "speed_multiplier": 1 },
+      "minecraft:behavior.hurt_by_target": { "priority": 1 },
+      "minecraft:loot": { "table": "loot_tables/entities/blood_bat.json" },
+      "minecraft:despawn": { "despawn_from_distance": {} }
+    }
+  }
+}

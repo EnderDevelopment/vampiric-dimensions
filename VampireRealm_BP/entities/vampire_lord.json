@@ -1,0 +1,40 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "vampirerealm:vampire_lord",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["vampire", "boss", "monster", "mob"] },
+      "minecraft:health": { "value": 250, "max": 250 },
+      "minecraft:movement": { "value": 0.3 },
+      "minecraft:attack": { "damage": 12 },
+      "minecraft:physics": {},
+      "minecraft:collision_box": { "width": 0.8, "height": 2.2 },
+      "minecraft:knockback_resistance": { "value": 0.9 },
+      "minecraft:navigation.walk": { "can_path_over_water": false, "avoid_water": true },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:can_climb": {},
+      "minecraft:behavior.melee_attack": { "priority": 2, "speed_multiplier": 1.3, "track_target": true },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 1,
+        "must_see": true,
+        "entity_types": [
+          { "filters": { "test": "is_family", "subject": "other", "value": "player" }, "max_dist": 40 }
+        ]
+      },
+      "minecraft:behavior.random_stroll": { "priority": 6 },
+      "minecraft:behavior.hurt_by_target": { "priority": 1 },
+      "minecraft:loot": { "table": "loot_tables/entities/vampire_lord.json" },
+      "minecraft:nameable": {},
+      "minecraft:breathable": { "total_supply": 15, "suffocate_time": 0 },
+      "minecraft:experience_reward": { "on_death": "query.last_hit_by_player ? 200 : 0" }
+    },
+    "component_groups": {},
+    "events": {}
+  }
+}

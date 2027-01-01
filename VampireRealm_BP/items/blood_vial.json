@@ -1,0 +1,24 @@
+{
+  "format_version": "1.21.20",
+  "minecraft:item": {
+    "description": {
+      "identifier": "vampirerealm:blood_vial",
+      "menu_category": { "category": "items" }
+    },
+    "components": {
+      "minecraft:icon": { "textures": { "default": "blood_vial" } },
+      "minecraft:display_name": { "value": "Blood Vial" },
+      "minecraft:max_stack_size": 16,
+      "minecraft:food": {
+        "nutrition": 4,
+        "saturation_modifier": 0.4,
+        "can_always_eat": true,
+        "effects": [
+          { "effect": "regeneration", "duration": 10, "amplifier": 1, "chance": 1.0 }
+        ]
+      },
+      "minecraft:use_animation": "drink",
+      "minecraft:use_duration": 1.6
+    }
+  }
+}
